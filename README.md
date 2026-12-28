@@ -1,5 +1,7 @@
 # 🐾 AI Pet Health Analyzer
 
+[![CI](https://github.com/harshith1432/AI-Pet-Health-Analyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/harshith1432/AI-Pet-Health-Analyzer/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Python](https://img.shields.io/badge/python-3.12-blue.svg)
+
 A full-stack AI-powered web application that allows users to upload photos of their dogs or cats to detect potential health issues and receive first-aid guidance and vet recommendations.
 
 ## 🎯 Project Goal
